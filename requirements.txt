@@ -1,0 +1,19 @@
+# Core LLM + orchestration
+anthropic>=0.40.0
+langgraph>=0.2.40
+langchain-core>=0.3.0
+
+# UI
+streamlit>=1.39.0
+
+# Config / env
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+
+# Data (ingestion uses stdlib; pandas only used by the UI for display/charts)
+pandas>=2.2.0
+
+# Reporting agent — Word document output + embedded charts
+python-docx>=1.1.2
+matplotlib>=3.9.0
